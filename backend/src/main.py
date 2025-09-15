@@ -1,17 +1,25 @@
-import json
-import os
-from typing import List, Dict
+import sys
+from pathlib import Path
 
 import uvicorn
 
 from contextlib import asynccontextmanager
-from fastapi import FastAPI, Request, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, Request
 from dotenv import load_dotenv
 
-from config.config import settings
-from src.api.health.handlers import health_router
-from src.api.webscoket.routes import ws_router
-from src.domain.logger.logger import setup_logging, get_logger
+from backend.config.config import settings
+
+# from config.config import settings
+
+# Добавляем пути для импорта
+backend_dir = Path(__file__).parent.parent
+sys.path.insert(0, str(backend_dir))
+sys.path.insert(0, str(backend_dir / "src"))
+
+# from config.config import settings
+from api.health.handlers import health_router
+from api.webscoket.routes import ws_router
+from domain.logger.logger import setup_logging, get_logger
 
 load_dotenv()
 
@@ -34,6 +42,7 @@ app.include_router(health_router)
 app.include_router(ws_router)
 
 
+# middleware
 @app.middleware("http")
 async def log_info(request: Request, call_next):
     api_logger = get_logger("src.api")

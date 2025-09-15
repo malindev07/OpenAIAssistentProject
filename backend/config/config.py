@@ -14,8 +14,11 @@ with open(CONFIG_FILE, "r") as f:
 
 class Settings(BaseSettings):
     # настройки из env
+    voicekit_endpoint: str
     voicekit_api_key: str
     voicekit_secret_key: str
+    openai_assistant_id: str
+    openai_api_key: str
     host: str
     port: int
     reload: bool

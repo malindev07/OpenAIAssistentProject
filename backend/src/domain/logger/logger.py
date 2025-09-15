@@ -2,7 +2,7 @@ import logging
 import logging.config
 from pathlib import Path
 
-from config.config import settings
+from backend.config.config import settings
 
 
 def setup_logging():

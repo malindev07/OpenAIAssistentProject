@@ -1,6 +1,6 @@
-from fastapi import APIRouter, Response, Request
+from fastapi import APIRouter, Request
 
-from src.api.health.schema import HealthServiceSchema, HealthVoiceKitSchema
+from backend.src.api.health.schema import HealthServiceSchema, HealthVoiceKitSchema
 
 health_router = APIRouter(prefix="/health", tags=["Health Check"])
 

@@ -1,0 +1,62 @@
+2025-08-26 18:18:17,021 - src.api - INFO - main:log_info:32 - Response: 200 for GET /health/ready
+2025-08-26 18:20:02,187 - src.api - INFO - main:log_info:32 - Response: 200 for GET /health/ready
+2025-08-26 18:20:06,572 - src.api - INFO - main:log_info:32 - Response: 200 for GET /health/ready
+2025-08-26 18:20:17,152 - src.api - INFO - main:log_info:32 - Response: 200 for GET /health
+2025-08-26 18:35:43,649 - src.api - INFO - Response: 404 for GET /
+2025-08-26 18:35:43,818 - src.api - INFO - Response: 404 for GET /favicon.ico
+2025-08-26 18:35:47,926 - src.api - INFO - Response: 404 for GET /d
+2025-08-26 18:35:51,776 - src.api - INFO - Response: 200 for GET /docs
+2025-08-26 18:35:52,610 - src.api - INFO - Response: 200 for GET /openapi.json
+2025-08-26 18:35:56,685 - src.api - INFO - Response: 200 for GET /health
+2025-08-26 18:36:18,014 - src.api - INFO - Response: 200 for GET /health
+2025-08-26 19:12:04,700 - src.api - INFO - Response: 200 for GET /health
+2025-08-26 20:05:53,254 - src.api - INFO - Response: 404 for GET /
+2025-08-26 20:05:55,698 - src.api - INFO - Response: 404 for GET /d
+2025-08-26 20:06:01,294 - src.api - INFO - Response: 200 for GET /health
+2025-08-26 20:06:38,548 - src.api - INFO - Response: 200 for GET /health
+2025-08-26 20:07:16,481 - src.api - INFO - Response: 404 for GET /
+2025-08-26 20:07:19,739 - src.api - INFO - Response: 404 for GET /d
+2025-08-26 20:07:25,008 - src.api - INFO - Response: 200 for GET /health
+2025-08-27 16:07:15,915 - src.api - INFO - Response: 404 for GET /
+2025-08-27 16:07:18,450 - src.api - INFO - Response: 200 for GET /health
+2025-08-27 16:07:18,562 - src.api - INFO - Response: 404 for GET /d
+2025-08-27 16:07:19,025 - src.api - INFO - Response: 404 for GET /d
+2025-08-27 16:07:21,810 - src.api - INFO - Response: 200 for GET /docs
+2025-08-27 16:07:22,084 - src.api - INFO - Response: 200 for GET /openapi.json
+2025-08-27 16:11:30,267 - src.api - INFO - Response: 404 for GET /ws/test-client
+2025-08-27 16:12:21,187 - src.api - INFO - Response: 404 for GET /ws/test-client
+2025-08-27 16:12:27,334 - src.api - INFO - Response: 404 for GET /ws/test-client
+2025-08-27 16:13:39,332 - src.api - INFO - Response: 404 for GET /ws/chat
+2025-08-27 16:16:36,611 - src.api - INFO - Response: 200 for GET /docs
+2025-08-27 16:16:36,755 - src.api - INFO - Response: 200 for GET /openapi.json
+2025-08-27 17:55:41,838 - src.api - INFO - Response: 404 for GET /websocket_test.html
+2025-08-27 17:55:42,014 - src.api - INFO - Response: 404 for GET /favicon.ico
+2025-08-27 17:55:56,634 - src.api - INFO - Response: 404 for GET /index.html
+2025-08-27 17:57:00,334 - src.api - INFO - Response: 404 for GET /index.html
+2025-08-27 17:57:00,922 - src.api - INFO - Response: 404 for GET /index.html
+2025-08-27 17:57:05,813 - src.api - INFO - Response: 404 for GET /
+2025-08-27 21:16:00,473 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:16:36,127 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:16:43,783 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:18:59,829 - src.api.webscoket.routes - INFO - user123 connected
+2025-08-27 21:18:59,830 - src.api.webscoket.routes - INFO - user456 connected
+2025-08-27 21:18:59,830 - src.api.webscoket.routes - INFO - operator_1 connected
+2025-08-27 21:20:05,933 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:20:09,799 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:21:32,186 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:21:36,462 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:22:46,575 - src.api.webscoket.routes - INFO - test-client connected
+2025-08-27 21:23:04,402 - src.api.webscoket.routes - INFO - test-client2 connected
+2025-08-27 21:23:05,405 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-08-27 21:33:22,773 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-08-27 21:33:24,129 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-08-27 21:33:37,153 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-08-27 21:39:51,329 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-08-27 21:39:53,211 - src.api.webscoket.routes - INFO - test-client2 connected
+2025-08-27 21:41:04,319 - src.api.webscoket.routes - INFO - test-client2 connected
+2025-08-27 21:41:04,981 - src.api.webscoket.routes - INFO - test-client1 connected
+2025-09-15 17:33:00,181 - src.api - INFO - Response: 404 for GET /
+2025-09-15 17:33:00,543 - src.api - INFO - Response: 404 for GET /favicon.ico
+2025-09-15 17:33:02,848 - src.api - INFO - Response: 200 for GET /docs
+2025-09-15 17:33:03,516 - src.api - INFO - Response: 200 for GET /openapi.json
+2025-09-15 17:33:08,898 - src.api - INFO - Response: 200 for GET /health/ready
