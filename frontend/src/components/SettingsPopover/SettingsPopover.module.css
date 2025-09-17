@@ -1,0 +1,194 @@
+
+.popover {
+  position: absolute;
+  top: 45px; /* Отступ от шапки */
+  right: 0;
+  width: 280px;
+  background-color: #2c3e50; /* Фон можно подобрать под твой дизайн */
+  border: 1px solid #4a5568;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  color: #ecf0f1;
+  font-weight: 500;
+}
+
+.sliderContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.slider {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.sliderValue {
+  font-size: 14px;
+  color: #bdc3c7;
+  min-width: 50px;
+  text-align: right;
+  font-family: monospace;
+}
+
+
+/* src/components/SettingsPopover/SettingsPopover.module.css */
+
+.popover {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  width: 320px; /* НЕМНОГО УВЕЛИЧЕНА ШИРИНА для размещения элементов */
+  background-color: #2c3e50;
+  border: 1px solid #4a5568;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Увеличен зазор между элементами */
+}
+
+.popoverTitle {
+  color: #ecf0f1;
+  font-size: 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #4a5568;
+  padding-bottom: 8px;
+}
+
+.intervalRow {
+  display: flex;
+  flex-wrap: wrap; /* Чтобы элементы могли переноситься на новую строку при необходимости */
+  align-items: center;
+  gap: 8px; /* Небольшой зазор между элементами в ряду */
+  border-bottom: 1px solid #34495e; /* Разделитель между интервалами */
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.intervalRow:last-of-type {
+  border-bottom: none; /* Убираем разделитель у последнего элемента */
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.label {
+  font-size: 14px;
+  color: #ecf0f1;
+  font-weight: 500;
+  flex-basis: 100%; /* Заголовок label занимает всю ширину */
+  margin-bottom: 4px;
+}
+
+.sliderContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Уменьшен зазор */
+  flex-grow: 1; /* Чтобы контейнер слайдера занимал всё доступное место */
+}
+
+.slider {
+  flex-grow: 1;
+  cursor: pointer;
+  -webkit-appearance: none; /* Для кастомного вида в WebKit браузерах */
+  appearance: none;
+  height: 6px;
+  background: #3498db;
+  outline: none;
+  border-radius: 3px;
+  opacity: 0.8;
+  transition: opacity .2s;
+}
+
+.slider:hover {
+  opacity: 1;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #2ecc71;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #2ecc71;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+
+.sliderValue {
+  font-size: 14px;
+  color: #bdc3c7;
+  min-width: 55px; /* Увеличено, чтобы "15 сек." вмещалось */
+  text-align: right;
+  font-family: monospace;
+}
+
+.removeIntervalButton {
+  color: #e74c3c;
+  cursor: pointer;
+  transition: color 0.2s;
+  flex-shrink: 0; /* Не сжимать кнопку */
+  margin-left: 4px; /* Отступ от слайдера */
+}
+
+.removeIntervalButton:hover {
+  color: #c0392b;
+}
+
+.addIntervalButton {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+  align-self: flex-start; /* Прижать к левому краю */
+}
+
+.addIntervalButton:hover {
+  background-color: #27ae60;
+}
+
+.resetSettingsContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #34495e;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.checkboxLabel {
+  font-size: 14px;
+  color: #bdc3c7;
+  cursor: pointer;
+}
